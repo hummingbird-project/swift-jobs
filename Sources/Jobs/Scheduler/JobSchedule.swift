@@ -357,18 +357,21 @@ public struct JobSchedule: MutableCollection, Sendable {
                 logger: self.jobQueue.logger
             )
             for job in scheduledJobSequence {
+                // Whether this scheduler still holds the scheduler lock once the job is due.
+                let lockHeld: Bool
                 do {
-                    try await cancelWhenGracefulShutdown {
+                    lockHeld = try await cancelWhenGracefulShutdown { () async throws -> Bool in
                         /// Wait until job is ready to schedule. Depending on if we are locking the scheduler
                         /// acquire the scheduler lock every so often
                         switch self.options.schedulerLock.value {
                         case .ignore:
                             try await Task.sleep(for: .seconds(job.date.timeIntervalSinceNow))
+                            return true
 
                         case .acquire(let every, let length):
                             guard await self.acquireLock(lockID, expiresIn: length) else {
                                 self.jobQueue.logger.info("Failed to acquire scheduler lock")
-                                break
+                                return false
                             }
 
                             while true {
@@ -382,14 +385,18 @@ public struct JobSchedule: MutableCollection, Sendable {
                                 try await Task.sleep(for: .seconds(every))
                                 guard await self.acquireLock(lockID, expiresIn: length) else {
                                     self.jobQueue.logger.info("Failed to acquire scheduler lock")
-                                    break
+                                    return false
                                 }
                             }
+                            return true
                         }
                     }
                 } catch {
                     break
                 }
+                // Another process has taken the lock (or acquiring it failed). Don't push the job: return
+                // so `run()` goes back to waiting for the lock and the new holder schedules it instead.
+                guard lockHeld else { return }
                 do {
                     let request = job.element.createJobRequest(job.date, job.nextScheduledAt)
                     _ = try await request.push(to: self.jobQueue, options: self.options.jobOptions)
