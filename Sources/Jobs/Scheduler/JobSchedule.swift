@@ -369,26 +369,20 @@ public struct JobSchedule: MutableCollection, Sendable {
                             return true
 
                         case .acquire(let every, let length):
-                            guard await self.acquireLock(lockID, expiresIn: length) else {
-                                self.jobQueue.logger.info("Failed to acquire scheduler lock")
-                                return false
-                            }
-
                             while true {
+                                guard await self.acquireLock(lockID, expiresIn: length) else {
+                                    self.jobQueue.logger.info("Failed to acquire scheduler lock")
+                                    return false
+                                }
                                 let timeInterval = job.date.timeIntervalSinceNow
                                 guard timeInterval > every else {
                                     if timeInterval > 0 {
                                         try await Task.sleep(for: .seconds(timeInterval))
                                     }
-                                    break
+                                    return true
                                 }
                                 try await Task.sleep(for: .seconds(every))
-                                guard await self.acquireLock(lockID, expiresIn: length) else {
-                                    self.jobQueue.logger.info("Failed to acquire scheduler lock")
-                                    return false
-                                }
                             }
-                            return true
                         }
                     }
                 } catch {

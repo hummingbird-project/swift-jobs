@@ -647,7 +647,7 @@ struct JobSchedulerTests {
             }
             // let the scheduler acquire the lock, then hand the lock to someone else
             try await Task.sleep(for: .milliseconds(200))
-            try await jobQueue.queue.setMetadata(
+            await jobQueue.queue.setMetadata(
                 key: JobMetadataKey<ByteBuffer>.jobSchedulerLock(schedulerName: schedulerName).name,
                 value: ByteBuffer(string: "another-process")
             )
