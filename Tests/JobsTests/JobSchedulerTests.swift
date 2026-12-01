@@ -8,6 +8,7 @@
 
 import Foundation
 import Logging
+import NIOCore
 import ServiceLifecycle
 import Testing
 
@@ -606,6 +607,57 @@ struct JobSchedulerTests {
                 try await serviceGroup.run()
             }
             await stream.first { _ in true }
+            await serviceGroup.triggerGracefulShutdown()
+        }
+    }
+
+    /// A scheduler that loses its lock must stop scheduling and go back to waiting for the lock,
+    /// not push jobs ahead of time without it.
+    @Test(.timeLimit(.minutes(1))) func testSchedulerStopsWhenLockIsLost() async throws {
+        var logger = Logger(label: "jobs")
+        logger.logLevel = .debug
+
+        let jobQueue = JobQueue(MemoryQueue(), logger: logger)
+        jobQueue.registerJob(name: "testSchedulerStopsWhenLockIsLost", parameters: String.self) { _, _ in }
+        // create schedule whose next job is half a minute away
+        let dateComponents = Calendar.current.dateComponents([.hour, .minute, .second], from: Date.now + 30)
+        var jobSchedule = JobSchedule()
+        jobSchedule.addJob(
+            "testSchedulerStopsWhenLockIsLost",
+            parameters: "Hello",
+            schedule: .everyMinute(second: dateComponents.second!)
+        )
+
+        let schedulerName = "testSchedulerStopsWhenLockIsLost"
+        try await withThrowingTaskGroup(of: Void.self) { group in
+            let serviceGroup = await ServiceGroup(
+                configuration: .init(
+                    services: [
+                        jobSchedule.scheduler(
+                            on: jobQueue,
+                            named: schedulerName,
+                            options: .init(schedulerLock: .acquire(every: .milliseconds(100), for: .milliseconds(300)))
+                        )
+                    ],
+                    logger: logger
+                )
+            )
+            group.addTask {
+                try await serviceGroup.run()
+            }
+            // let the scheduler acquire the lock, then hand the lock to someone else
+            try await Task.sleep(for: .milliseconds(200))
+            await jobQueue.queue.setMetadata(
+                key: JobMetadataKey<ByteBuffer>.jobSchedulerLock(schedulerName: schedulerName).name,
+                value: ByteBuffer(string: "another-process")
+            )
+            // give the scheduler time to notice on its next renewal
+            try await Task.sleep(for: .milliseconds(500))
+
+            let lastDate = try await jobQueue.queue.getMetadata(
+                .jobScheduleLastDate(schedulerName: schedulerName, jobName: "testSchedulerStopsWhenLockIsLost")
+            )
+            #expect(lastDate == nil)
             await serviceGroup.triggerGracefulShutdown()
         }
     }
