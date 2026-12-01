@@ -1,0 +1,679 @@
+{
+  "@context" : "https://spdx.org/rdf/3.0.1/spdx-context.jsonld",
+  "@graph" : [
+    {
+      "creationInfo" : "urn:uuid:e8bae51a-afc7-4fb9-8e73-f93fef77f7b1:creationInfo",
+      "from" : "urn:uuid:e8bae51a-afc7-4fb9-8e73-f93fef77f7b1",
+      "relationshipType" : "hasDeclaredLicense",
+      "spdxId" : "urn:uuid:e8bae51a-afc7-4fb9-8e73-f93fef77f7b1-hasDeclaredLicense-urn:spdx:Apache-2.0",
+      "to" : [
+        "urn:spdx:Apache-2.0"
+      ],
+      "type" : "Relationship"
+    },
+    {
+      "creationInfo" : "urn:uuid:e8bae51a-afc7-4fb9-8e73-f93fef77f7b1:creationInfo",
+      "simplelicensing_licenseExpression" : "Apache-2.0",
+      "spdxId" : "urn:spdx:Apache-2.0",
+      "type" : "simplelicensing_LicenseExpression"
+    },
+    {
+      "@id" : "urn:uuid:e8bae51a-afc7-4fb9-8e73-f93fef77f7b1:creationInfo",
+      "created" : "2026-12-01T11:47:48Z",
+      "createdBy" : [
+        "urn:uuid:e8bae51a-afc7-4fb9-8e73-f93fef77f7b1"
+      ],
+      "specVersion" : "6.4.3",
+      "type" : "CreationInfo"
+    },
+    {
+      "creationInfo" : "urn:uuid:e8bae51a-afc7-4fb9-8e73-f93fef77f7b1:creationInfo",
+      "name" : "swift-package-manager",
+      "spdxId" : "urn:uuid:e8bae51a-afc7-4fb9-8e73-f93fef77f7b1",
+      "type" : "Agent"
+    },
+    {
+      "@id" : "_:creationInfo",
+      "created" : "2026-12-01T11:47:48Z",
+      "createdBy" : [
+        "urn:uuid:e8bae51a-afc7-4fb9-8e73-f93fef77f7b1"
+      ],
+      "specVersion" : "3.0.1",
+      "type" : "CreationInfo"
+    },
+    {
+      "creationInfo" : "_:creationInfo",
+      "profileConformance" : [
+        "core",
+        "software"
+      ],
+      "rootElement" : [
+        "urn:spdx:swift-jobs"
+      ],
+      "spdxId" : "urn:uuid:52aa37c7-1ce3-4058-9b85-3ded8e60cc1f",
+      "type" : "software_Sbom"
+    },
+    {
+      "creationInfo" : "_:creationInfo",
+      "from" : "urn:uuid:52aa37c7-1ce3-4058-9b85-3ded8e60cc1f",
+      "relationshipType" : "describes",
+      "spdxId" : "urn:uuid:52aa37c7-1ce3-4058-9b85-3ded8e60cc1f-describes-urn:spdx:swift-jobs",
+      "to" : [
+        "urn:spdx:swift-jobs"
+      ],
+      "type" : "Relationship"
+    },
+    {
+      "creationInfo" : "_:creationInfo",
+      "profileConformance" : [
+        "core",
+        "software"
+      ],
+      "rootElement" : [
+        "urn:uuid:52aa37c7-1ce3-4058-9b85-3ded8e60cc1f"
+      ],
+      "spdxId" : "urn:uuid:3c250272-b660-4ebc-911d-2df45fb3be85",
+      "type" : "SpdxDocument"
+    },
+    {
+      "creationInfo" : "_:creationInfo",
+      "description" : "<ResolvedPackage: swift-async-algorithms>",
+      "externalUrl" : "pkg:swift/github.com/apple/swift-async-algorithms@1.1.7",
+      "name" : "swift-async-algorithms",
+      "software_internalVersion" : "1.1.7",
+      "software_primaryPurpose" : "library",
+      "spdxId" : "urn:spdx:swift-async-algorithms",
+      "summary" : "swift-package",
+      "type" : "software_Package"
+    },
+    {
+      "creationInfo" : "_:creationInfo",
+      "externalUrl" : "pkg:swift/github.com/apple/swift-async-algorithms:AsyncAlgorithms@1.1.7",
+      "name" : "AsyncAlgorithms",
+      "software_internalVersion" : "1.1.7",
+      "software_primaryPurpose" : "library",
+      "spdxId" : "urn:spdx:swift-async-algorithms:AsyncAlgorithms",
+      "summary" : "swift-product",
+      "type" : "software_Package"
+    },
+    {
+      "creationInfo" : "_:creationInfo",
+      "description" : "<ResolvedPackage: swift-atomics>",
+      "externalUrl" : "pkg:swift/github.com/apple/swift-atomics@1.3.1",
+      "name" : "swift-atomics",
+      "software_internalVersion" : "1.3.1",
+      "software_primaryPurpose" : "library",
+      "spdxId" : "urn:spdx:swift-atomics",
+      "summary" : "swift-package",
+      "type" : "software_Package"
+    },
+    {
+      "creationInfo" : "_:creationInfo",
+      "externalUrl" : "pkg:swift/github.com/apple/swift-atomics:Atomics@1.3.1",
+      "name" : "Atomics",
+      "software_internalVersion" : "1.3.1",
+      "software_primaryPurpose" : "library",
+      "spdxId" : "urn:spdx:swift-atomics:Atomics",
+      "summary" : "swift-product",
+      "type" : "software_Package"
+    },
+    {
+      "creationInfo" : "_:creationInfo",
+      "description" : "<ResolvedPackage: swift-collections>",
+      "externalUrl" : "pkg:swift/github.com/apple/swift-collections@1.7.7",
+      "name" : "swift-collections",
+      "software_internalVersion" : "1.7.7",
+      "software_primaryPurpose" : "library",
+      "spdxId" : "urn:spdx:swift-collections",
+      "summary" : "swift-package",
+      "type" : "software_Package"
+    },
+    {
+      "creationInfo" : "_:creationInfo",
+      "externalUrl" : "pkg:swift/github.com/apple/swift-collections:DequeModule@1.7.7",
+      "name" : "DequeModule",
+      "software_internalVersion" : "1.7.7",
+      "software_primaryPurpose" : "library",
+      "spdxId" : "urn:spdx:swift-collections:DequeModule",
+      "summary" : "swift-product",
+      "type" : "software_Package"
+    },
+    {
+      "creationInfo" : "_:creationInfo",
+      "externalUrl" : "pkg:swift/github.com/apple/swift-collections:OrderedCollections@1.7.7",
+      "name" : "OrderedCollections",
+      "software_internalVersion" : "1.7.7",
+      "software_primaryPurpose" : "library",
+      "spdxId" : "urn:spdx:swift-collections:OrderedCollections",
+      "summary" : "swift-product",
+      "type" : "software_Package"
+    },
+    {
+      "creationInfo" : "_:creationInfo",
+      "description" : "<ResolvedPackage: swift-distributed-tracing>",
+      "externalUrl" : "pkg:swift/github.com/apple/swift-distributed-tracing@1.7.4",
+      "name" : "swift-distributed-tracing",
+      "software_internalVersion" : "1.7.4",
+      "software_primaryPurpose" : "library",
+      "spdxId" : "urn:spdx:swift-distributed-tracing",
+      "summary" : "swift-package",
+      "type" : "software_Package"
+    },
+    {
+      "creationInfo" : "_:creationInfo",
+      "externalUrl" : "pkg:swift/github.com/apple/swift-distributed-tracing:Tracing@1.7.4",
+      "name" : "Tracing",
+      "software_internalVersion" : "1.7.4",
+      "software_primaryPurpose" : "library",
+      "spdxId" : "urn:spdx:swift-distributed-tracing:Tracing",
+      "summary" : "swift-product",
+      "type" : "software_Package"
+    },
+    {
+      "creationInfo" : "_:creationInfo",
+      "description" : "<ResolvedPackage: swift-extras-base64>",
+      "externalUrl" : "pkg:swift/github.com/swift-extras/swift-extras-base64@1.2.0",
+      "name" : "swift-extras-base64",
+      "software_internalVersion" : "1.2.0",
+      "software_primaryPurpose" : "library",
+      "spdxId" : "urn:spdx:swift-extras-base64",
+      "summary" : "swift-package",
+      "type" : "software_Package"
+    },
+    {
+      "creationInfo" : "_:creationInfo",
+      "externalUrl" : "pkg:swift/github.com/swift-extras/swift-extras-base64:ExtrasBase64@1.2.0",
+      "name" : "ExtrasBase64",
+      "software_internalVersion" : "1.2.0",
+      "software_primaryPurpose" : "library",
+      "spdxId" : "urn:spdx:swift-extras-base64:ExtrasBase64",
+      "summary" : "swift-product",
+      "type" : "software_Package"
+    },
+    {
+      "creationInfo" : "_:creationInfo",
+      "description" : "<ResolvedPackage: swift-jobs>",
+      "externalUrl" : "pkg:swift/swift-jobs",
+      "name" : "swift-jobs",
+      "software_internalVersion" : "unknown",
+      "software_primaryPurpose" : "library",
+      "spdxId" : "urn:spdx:swift-jobs",
+      "summary" : "swift-package",
+      "type" : "software_Package"
+    },
+    {
+      "creationInfo" : "_:creationInfo",
+      "externalUrl" : "pkg:swift/swift-jobs/swift-jobs:Jobs",
+      "name" : "Jobs",
+      "software_internalVersion" : "unknown",
+      "software_primaryPurpose" : "library",
+      "spdxId" : "urn:spdx:swift-jobs:Jobs",
+      "summary" : "swift-product",
+      "type" : "software_Package"
+    },
+    {
+      "creationInfo" : "_:creationInfo",
+      "externalUrl" : "pkg:swift/swift-jobs/swift-jobs:JobsTests",
+      "name" : "JobsTests",
+      "software_internalVersion" : "unknown",
+      "software_primaryPurpose" : "library",
+      "spdxId" : "urn:spdx:swift-jobs:JobsTests",
+      "summary" : "swift-product",
+      "type" : "software_Package"
+    },
+    {
+      "creationInfo" : "_:creationInfo",
+      "description" : "<ResolvedPackage: swift-log>",
+      "externalUrl" : "pkg:swift/github.com/apple/swift-log@1.17.2",
+      "name" : "swift-log",
+      "software_internalVersion" : "1.17.2",
+      "software_primaryPurpose" : "library",
+      "spdxId" : "urn:spdx:swift-log",
+      "summary" : "swift-package",
+      "type" : "software_Package"
+    },
+    {
+      "creationInfo" : "_:creationInfo",
+      "externalUrl" : "pkg:swift/github.com/apple/swift-log:Logging@1.17.2",
+      "name" : "Logging",
+      "software_internalVersion" : "1.17.2",
+      "software_primaryPurpose" : "library",
+      "spdxId" : "urn:spdx:swift-log:Logging",
+      "summary" : "swift-product",
+      "type" : "software_Package"
+    },
+    {
+      "creationInfo" : "_:creationInfo",
+      "description" : "<ResolvedPackage: swift-metrics>",
+      "externalUrl" : "pkg:swift/github.com/apple/swift-metrics@2.13.1",
+      "name" : "swift-metrics",
+      "software_internalVersion" : "2.13.1",
+      "software_primaryPurpose" : "library",
+      "spdxId" : "urn:spdx:swift-metrics",
+      "summary" : "swift-package",
+      "type" : "software_Package"
+    },
+    {
+      "creationInfo" : "_:creationInfo",
+      "externalUrl" : "pkg:swift/github.com/apple/swift-metrics:Metrics@2.13.1",
+      "name" : "Metrics",
+      "software_internalVersion" : "2.13.1",
+      "software_primaryPurpose" : "library",
+      "spdxId" : "urn:spdx:swift-metrics:Metrics",
+      "summary" : "swift-product",
+      "type" : "software_Package"
+    },
+    {
+      "creationInfo" : "_:creationInfo",
+      "description" : "<ResolvedPackage: swift-nio>",
+      "externalUrl" : "pkg:swift/github.com/apple/swift-nio@2.105.2",
+      "name" : "swift-nio",
+      "software_internalVersion" : "2.105.2",
+      "software_primaryPurpose" : "library",
+      "spdxId" : "urn:spdx:swift-nio",
+      "summary" : "swift-package",
+      "type" : "software_Package"
+    },
+    {
+      "creationInfo" : "_:creationInfo",
+      "externalUrl" : "pkg:swift/github.com/apple/swift-nio:NIOCore@2.105.2",
+      "name" : "NIOCore",
+      "software_internalVersion" : "2.105.2",
+      "software_primaryPurpose" : "library",
+      "spdxId" : "urn:spdx:swift-nio:NIOCore",
+      "summary" : "swift-product",
+      "type" : "software_Package"
+    },
+    {
+      "creationInfo" : "_:creationInfo",
+      "externalUrl" : "pkg:swift/github.com/apple/swift-nio:NIOFoundationCompat@2.105.2",
+      "name" : "NIOFoundationCompat",
+      "software_internalVersion" : "2.105.2",
+      "software_primaryPurpose" : "library",
+      "spdxId" : "urn:spdx:swift-nio:NIOFoundationCompat",
+      "summary" : "swift-product",
+      "type" : "software_Package"
+    },
+    {
+      "creationInfo" : "_:creationInfo",
+      "description" : "<ResolvedPackage: swift-service-lifecycle>",
+      "externalUrl" : "pkg:swift/github.com/swift-server/swift-service-lifecycle@2.13.0",
+      "name" : "swift-service-lifecycle",
+      "software_internalVersion" : "2.13.0",
+      "software_primaryPurpose" : "library",
+      "spdxId" : "urn:spdx:swift-service-lifecycle",
+      "summary" : "swift-package",
+      "type" : "software_Package"
+    },
+    {
+      "creationInfo" : "_:creationInfo",
+      "externalUrl" : "pkg:swift/github.com/swift-server/swift-service-lifecycle:ServiceLifecycle@2.13.0",
+      "name" : "ServiceLifecycle",
+      "software_internalVersion" : "2.13.0",
+      "software_primaryPurpose" : "library",
+      "spdxId" : "urn:spdx:swift-service-lifecycle:ServiceLifecycle",
+      "summary" : "swift-product",
+      "type" : "software_Package"
+    },
+    {
+      "creationInfo" : "_:creationInfo",
+      "from" : "urn:spdx:swift-async-algorithms",
+      "relationshipType" : "dependsOn",
+      "spdxId" : "urn:spdx:swift-async-algorithms-dependsOn",
+      "to" : [
+        "urn:spdx:swift-async-algorithms:AsyncAlgorithms",
+        "urn:spdx:swift-collections"
+      ],
+      "type" : "Relationship"
+    },
+    {
+      "creationInfo" : "_:creationInfo",
+      "from" : "urn:spdx:swift-async-algorithms:AsyncAlgorithms",
+      "relationshipType" : "dependsOn",
+      "spdxId" : "urn:spdx:swift-async-algorithms:AsyncAlgorithms-dependsOn",
+      "to" : [
+        "urn:spdx:swift-collections:DequeModule",
+        "urn:spdx:swift-collections:OrderedCollections"
+      ],
+      "type" : "Relationship"
+    },
+    {
+      "creationInfo" : "_:creationInfo",
+      "from" : "urn:spdx:swift-atomics",
+      "relationshipType" : "dependsOn",
+      "spdxId" : "urn:spdx:swift-atomics-dependsOn",
+      "to" : [
+        "urn:spdx:swift-atomics:Atomics"
+      ],
+      "type" : "Relationship"
+    },
+    {
+      "creationInfo" : "_:creationInfo",
+      "from" : "urn:spdx:swift-collections",
+      "relationshipType" : "dependsOn",
+      "spdxId" : "urn:spdx:swift-collections-dependsOn",
+      "to" : [
+        "urn:spdx:swift-collections:DequeModule",
+        "urn:spdx:swift-collections:OrderedCollections"
+      ],
+      "type" : "Relationship"
+    },
+    {
+      "creationInfo" : "_:creationInfo",
+      "from" : "urn:spdx:swift-distributed-tracing",
+      "relationshipType" : "dependsOn",
+      "spdxId" : "urn:spdx:swift-distributed-tracing-dependsOn",
+      "to" : [
+        "urn:spdx:swift-distributed-tracing:Tracing"
+      ],
+      "type" : "Relationship"
+    },
+    {
+      "creationInfo" : "_:creationInfo",
+      "from" : "urn:spdx:swift-extras-base64",
+      "relationshipType" : "dependsOn",
+      "spdxId" : "urn:spdx:swift-extras-base64-dependsOn",
+      "to" : [
+        "urn:spdx:swift-extras-base64:ExtrasBase64"
+      ],
+      "type" : "Relationship"
+    },
+    {
+      "creationInfo" : "_:creationInfo",
+      "from" : "urn:spdx:swift-jobs",
+      "relationshipType" : "dependsOn",
+      "spdxId" : "urn:spdx:swift-jobs-dependsOn",
+      "to" : [
+        "urn:spdx:swift-async-algorithms",
+        "urn:spdx:swift-collections",
+        "urn:spdx:swift-distributed-tracing",
+        "urn:spdx:swift-extras-base64",
+        "urn:spdx:swift-jobs:Jobs",
+        "urn:spdx:swift-jobs:JobsTests",
+        "urn:spdx:swift-log",
+        "urn:spdx:swift-metrics",
+        "urn:spdx:swift-nio",
+        "urn:spdx:swift-service-lifecycle"
+      ],
+      "type" : "Relationship"
+    },
+    {
+      "creationInfo" : "_:creationInfo",
+      "from" : "urn:spdx:swift-jobs",
+      "relationshipType" : "hasTest",
+      "spdxId" : "urn:spdx:swift-jobs-hasTest",
+      "to" : [
+        "urn:spdx:swift-jobs:JobsTests"
+      ],
+      "type" : "Relationship"
+    },
+    {
+      "creationInfo" : "_:creationInfo",
+      "from" : "urn:spdx:swift-jobs:Jobs",
+      "relationshipType" : "dependsOn",
+      "spdxId" : "urn:spdx:swift-jobs:Jobs-dependsOn",
+      "to" : [
+        "urn:spdx:swift-collections:DequeModule",
+        "urn:spdx:swift-distributed-tracing:Tracing",
+        "urn:spdx:swift-extras-base64:ExtrasBase64",
+        "urn:spdx:swift-log:Logging",
+        "urn:spdx:swift-metrics:Metrics",
+        "urn:spdx:swift-nio:NIOCore",
+        "urn:spdx:swift-nio:NIOFoundationCompat",
+        "urn:spdx:swift-service-lifecycle:ServiceLifecycle"
+      ],
+      "type" : "Relationship"
+    },
+    {
+      "creationInfo" : "_:creationInfo",
+      "from" : "urn:spdx:swift-log",
+      "relationshipType" : "dependsOn",
+      "spdxId" : "urn:spdx:swift-log-dependsOn",
+      "to" : [
+        "urn:spdx:swift-log:Logging"
+      ],
+      "type" : "Relationship"
+    },
+    {
+      "creationInfo" : "_:creationInfo",
+      "from" : "urn:spdx:swift-metrics",
+      "relationshipType" : "dependsOn",
+      "spdxId" : "urn:spdx:swift-metrics-dependsOn",
+      "to" : [
+        "urn:spdx:swift-metrics:Metrics"
+      ],
+      "type" : "Relationship"
+    },
+    {
+      "creationInfo" : "_:creationInfo",
+      "from" : "urn:spdx:swift-nio",
+      "relationshipType" : "dependsOn",
+      "spdxId" : "urn:spdx:swift-nio-dependsOn",
+      "to" : [
+        "urn:spdx:swift-atomics",
+        "urn:spdx:swift-collections",
+        "urn:spdx:swift-nio:NIOCore",
+        "urn:spdx:swift-nio:NIOFoundationCompat"
+      ],
+      "type" : "Relationship"
+    },
+    {
+      "creationInfo" : "_:creationInfo",
+      "from" : "urn:spdx:swift-nio:NIOCore",
+      "relationshipType" : "dependsOn",
+      "spdxId" : "urn:spdx:swift-nio:NIOCore-dependsOn",
+      "to" : [
+        "urn:spdx:swift-atomics:Atomics",
+        "urn:spdx:swift-collections:DequeModule"
+      ],
+      "type" : "Relationship"
+    },
+    {
+      "creationInfo" : "_:creationInfo",
+      "from" : "urn:spdx:swift-nio:NIOFoundationCompat",
+      "relationshipType" : "dependsOn",
+      "spdxId" : "urn:spdx:swift-nio:NIOFoundationCompat-dependsOn",
+      "to" : [
+        "urn:spdx:swift-atomics:Atomics",
+        "urn:spdx:swift-collections:DequeModule"
+      ],
+      "type" : "Relationship"
+    },
+    {
+      "creationInfo" : "_:creationInfo",
+      "from" : "urn:spdx:swift-service-lifecycle",
+      "relationshipType" : "dependsOn",
+      "spdxId" : "urn:spdx:swift-service-lifecycle-dependsOn",
+      "to" : [
+        "urn:spdx:swift-async-algorithms",
+        "urn:spdx:swift-log",
+        "urn:spdx:swift-service-lifecycle:ServiceLifecycle"
+      ],
+      "type" : "Relationship"
+    },
+    {
+      "creationInfo" : "_:creationInfo",
+      "from" : "urn:spdx:swift-service-lifecycle:ServiceLifecycle",
+      "relationshipType" : "dependsOn",
+      "spdxId" : "urn:spdx:swift-service-lifecycle:ServiceLifecycle-dependsOn",
+      "to" : [
+        "urn:spdx:swift-async-algorithms:AsyncAlgorithms",
+        "urn:spdx:swift-log:Logging"
+      ],
+      "type" : "Relationship"
+    },
+    {
+      "externalIdentifierType" : "gitoid",
+      "identifier" : "urn:spdx:0442cb5a3f98ab802acb777929fdb446bda11a34",
+      "identifierLocator" : [
+        "https://github.com/apple/swift-atomics.git"
+      ],
+      "type" : "ExternalIdentifier"
+    },
+    {
+      "externalIdentifierType" : "gitoid",
+      "identifier" : "urn:spdx:13713a4ffdee8abd929f92568ee9462a46ae26e0",
+      "identifierLocator" : [
+        "https://github.com/apple/swift-async-algorithms.git"
+      ],
+      "type" : "ExternalIdentifier"
+    },
+    {
+      "externalIdentifierType" : "gitoid",
+      "identifier" : "urn:spdx:1fafba0208bc3daf47ecd707fc41d2f40c4337e7",
+      "identifierLocator" : [
+        "https://github.com/apple/swift-collections.git"
+      ],
+      "type" : "ExternalIdentifier"
+    },
+    {
+      "externalIdentifierType" : "gitoid",
+      "identifier" : "urn:spdx:5da0b6ea2a89dcce222eec559289e298d357d0a5",
+      "identifierLocator" : [
+        "https://github.com/apple/swift-metrics.git"
+      ],
+      "type" : "ExternalIdentifier"
+    },
+    {
+      "externalIdentifierType" : "gitoid",
+      "identifier" : "urn:spdx:9f982a7ec8dd815bf57024e39de592813ca14399",
+      "identifierLocator" : [
+        "https://github.com/apple/swift-distributed-tracing.git"
+      ],
+      "type" : "ExternalIdentifier"
+    },
+    {
+      "externalIdentifierType" : "gitoid",
+      "identifier" : "urn:spdx:a18ee16b8039866fd919bdb4e8e906882d4ecc75",
+      "identifierLocator" : [
+        "https://github.com/swift-server/swift-service-lifecycle.git"
+      ],
+      "type" : "ExternalIdentifier"
+    },
+    {
+      "externalIdentifierType" : "gitoid",
+      "identifier" : "urn:spdx:b003027fc38b649a43e9aad77c3d4e4a2c5b6997",
+      "identifierLocator" : [
+        "https://github.com/apple/swift-nio.git"
+      ],
+      "type" : "ExternalIdentifier"
+    },
+    {
+      "externalIdentifierType" : "gitoid",
+      "identifier" : "urn:spdx:c7413d967b97aae67c46452bf7645bdb7b200e8e",
+      "identifierLocator" : [
+        "https://github.com/apple/swift-log.git"
+      ],
+      "type" : "ExternalIdentifier"
+    },
+    {
+      "externalIdentifierType" : "gitoid",
+      "identifier" : "urn:spdx:c803790ffc55c4b4f297f52ee6fbd5b0b3d046ef",
+      "identifierLocator" : [
+        "https://github.com/swift-extras/swift-extras-base64.git"
+      ],
+      "type" : "ExternalIdentifier"
+    },
+    {
+      "creationInfo" : "_:creationInfo",
+      "from" : "urn:spdx:0442cb5a3f98ab802acb777929fdb446bda11a34",
+      "relationshipType" : "generates",
+      "spdxId" : "urn:spdx:0442cb5a3f98ab802acb777929fdb446bda11a34-generates",
+      "to" : [
+        "urn:spdx:swift-atomics",
+        "urn:spdx:swift-atomics:Atomics"
+      ],
+      "type" : "Relationship"
+    },
+    {
+      "creationInfo" : "_:creationInfo",
+      "from" : "urn:spdx:13713a4ffdee8abd929f92568ee9462a46ae26e0",
+      "relationshipType" : "generates",
+      "spdxId" : "urn:spdx:13713a4ffdee8abd929f92568ee9462a46ae26e0-generates",
+      "to" : [
+        "urn:spdx:swift-async-algorithms",
+        "urn:spdx:swift-async-algorithms:AsyncAlgorithms"
+      ],
+      "type" : "Relationship"
+    },
+    {
+      "creationInfo" : "_:creationInfo",
+      "from" : "urn:spdx:1fafba0208bc3daf47ecd707fc41d2f40c4337e7",
+      "relationshipType" : "generates",
+      "spdxId" : "urn:spdx:1fafba0208bc3daf47ecd707fc41d2f40c4337e7-generates",
+      "to" : [
+        "urn:spdx:swift-collections",
+        "urn:spdx:swift-collections:DequeModule",
+        "urn:spdx:swift-collections:OrderedCollections"
+      ],
+      "type" : "Relationship"
+    },
+    {
+      "creationInfo" : "_:creationInfo",
+      "from" : "urn:spdx:5da0b6ea2a89dcce222eec559289e298d357d0a5",
+      "relationshipType" : "generates",
+      "spdxId" : "urn:spdx:5da0b6ea2a89dcce222eec559289e298d357d0a5-generates",
+      "to" : [
+        "urn:spdx:swift-metrics",
+        "urn:spdx:swift-metrics:Metrics"
+      ],
+      "type" : "Relationship"
+    },
+    {
+      "creationInfo" : "_:creationInfo",
+      "from" : "urn:spdx:9f982a7ec8dd815bf57024e39de592813ca14399",
+      "relationshipType" : "generates",
+      "spdxId" : "urn:spdx:9f982a7ec8dd815bf57024e39de592813ca14399-generates",
+      "to" : [
+        "urn:spdx:swift-distributed-tracing",
+        "urn:spdx:swift-distributed-tracing:Tracing"
+      ],
+      "type" : "Relationship"
+    },
+    {
+      "creationInfo" : "_:creationInfo",
+      "from" : "urn:spdx:a18ee16b8039866fd919bdb4e8e906882d4ecc75",
+      "relationshipType" : "generates",
+      "spdxId" : "urn:spdx:a18ee16b8039866fd919bdb4e8e906882d4ecc75-generates",
+      "to" : [
+        "urn:spdx:swift-service-lifecycle",
+        "urn:spdx:swift-service-lifecycle:ServiceLifecycle"
+      ],
+      "type" : "Relationship"
+    },
+    {
+      "creationInfo" : "_:creationInfo",
+      "from" : "urn:spdx:b003027fc38b649a43e9aad77c3d4e4a2c5b6997",
+      "relationshipType" : "generates",
+      "spdxId" : "urn:spdx:b003027fc38b649a43e9aad77c3d4e4a2c5b6997-generates",
+      "to" : [
+        "urn:spdx:swift-nio",
+        "urn:spdx:swift-nio:NIOCore",
+        "urn:spdx:swift-nio:NIOFoundationCompat"
+      ],
+      "type" : "Relationship"
+    },
+    {
+      "creationInfo" : "_:creationInfo",
+      "from" : "urn:spdx:c7413d967b97aae67c46452bf7645bdb7b200e8e",
+      "relationshipType" : "generates",
+      "spdxId" : "urn:spdx:c7413d967b97aae67c46452bf7645bdb7b200e8e-generates",
+      "to" : [
+        "urn:spdx:swift-log",
+        "urn:spdx:swift-log:Logging"
+      ],
+      "type" : "Relationship"
+    },
+    {
+      "creationInfo" : "_:creationInfo",
+      "from" : "urn:spdx:c803790ffc55c4b4f297f52ee6fbd5b0b3d046ef",
+      "relationshipType" : "generates",
+      "spdxId" : "urn:spdx:c803790ffc55c4b4f297f52ee6fbd5b0b3d046ef-generates",
+      "to" : [
+        "urn:spdx:swift-extras-base64",
+        "urn:spdx:swift-extras-base64:ExtrasBase64"
+      ],
+      "type" : "Relationship"
+    }
+  ]
+}
